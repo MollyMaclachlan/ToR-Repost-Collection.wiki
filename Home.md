@@ -8,7 +8,11 @@ For a changelog for this collection, [see here](https://github.com/MurdoMaclachl
 
 ## Usage
 
-The easiest way to use this repository is with the **directory pages** in the side bar to the right. Each directory contains a list of memes & reposts fitting its name. At a basic level, each entry contains three links:
+The easiest way to use this repository is with the **directory pages** in the side bar to the right. Each directory contains a list of memes & reposts fitting its name, and you can expand the directories in the sidebar to get a quick overview of the names of all memes contained there.
+
+Unfortunately, GitHub's page search function only returns top-level pages, so it isn't useful for searching for a specific template, but the easiest rule to follow is: specifically LGBT-related templates are in the LGBT category, Wojak templates are in the Wojak category, and everything else is currently in Generic.
+
+At a basic level, each template entry contains three links:
 
 - **source**: the markdown source for the template.
 - **preview**: a rendered preview to give you an idea of what it will look like -- note that this is displayed with GitHub's markdown renderer, not Reddit's.
