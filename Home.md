@@ -22,4 +22,4 @@ First of all, this repository is **unofficial**; it is maintained in my capacity
 
 ## Contributing
 
-#### Coming soon
+**Contributing guide coming soon**
