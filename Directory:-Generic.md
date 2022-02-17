@@ -25,7 +25,7 @@ Images of Bernie Sanders' various expressions during his Iowa Victory speech, us
 **Links:**\
 [source](https://raw.githubusercontent.com/MurdoMaclachlan/ToR-Repost-Collection/master/generic/bernie-sanders-iowa-victory-speech/bernie-sanders-iowa-victory-speech.md)\
 [preview](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/tree/master/generic/bernie-sanders-iowa-victory-speech/bernie-sanders-iowa-victory-speech.md)\
-[image](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/tree/master/generic/bernie-sanders-iowa-victory-speech/bernie_sanders-iowa-victory-speech.jpg)
+[image](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/tree/master/generic/bernie-sanders-iowa-victory-speech/bernie-sanders-iowa-victory-speech.jpg)
 
 ## Blue Button Rush
 
