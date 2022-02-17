@@ -4,6 +4,8 @@ This is a collection of templates for common memes and reposts that should make 
 
 If you don't know [r/TranscribersOfReddit](https://www.reddit.com/r/TranscribersOfReddit) and are interested in why we do this, head over to the [FAQ](https://www.reddit.com/r/TranscribersOfReddit/wiki/index).
 
+For a changelog for this collection, [see here](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/blob/master/CHANGELOG.md).
+
 ## Usage
 
 The easiest way to use this repository is with the **directory pages** in the side bar to the right. Each directory contains a list of memes & reposts fitting its name. At a basic level, each entry contains three links:
