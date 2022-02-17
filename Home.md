@@ -6,7 +6,7 @@ If you don't know [r/TranscribersOfReddit](https://www.reddit.com/r/Transcribers
 
 ## Usage
 
-The easiest way to use this repository is with the **directory pages** in the side bar to the right. Each directory contains a list of memes fitting its name. At a basic level, each meme contains three links:
+The easiest way to use this repository is with the **directory pages** in the side bar to the right. Each directory contains a list of memes & reposts fitting its name. At a basic level, each entry contains three links:
 
 - **source**: the markdown source for the template.
 - **preview**: a rendered preview to give you an idea of what it will look like -- note that this is displayed with GitHub's markdown renderer, not Reddit's.
