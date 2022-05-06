@@ -6,6 +6,12 @@ If you don't know [r/TranscribersOfReddit](https://www.reddit.com/r/Transcribers
 
 For a changelog for this collection, [see here](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/blob/master/CHANGELOG.md).
 
+## Disclaimers
+
+First of all, this repository is **unofficial**; it is maintained in my capacity as a volunteer, NOT as a moderator. There are a lot of templates here and it is not guaranteed that all of them are 100% up to date with the newest guidelines. It is your responsibility to know the guidelines and double check that your transcription meets them, even if using one of these templates.
+
+**For new transcribers**, it is highly recommended that you do NOT use this repository until you have some experience with transcribing memes and images yourself. As stated above, it's not definite that everything here is up to date, and it will be far more beneficial for you to learn the basics early rather than copy paste for some quick gamma.
+
 ## Usage
 
 The easiest way to use this repository is with the **directory pages** in the side bar to the right. Each directory contains a list of memes & reposts fitting its name, and you can expand the directories in the sidebar to get a quick overview of the names of all memes contained there.
@@ -19,12 +25,6 @@ At a basic level, each template entry contains three links:
 - **image**: an example image of the meme/repost being transcribed.
 
 Some templates have multiple variants, either because the meme has several types that need to be transcribed a little differently, or because there are different common ways of transcribing the meme. In the latter case, there is a recommended variant, which is always listed first.
-
-## Disclaimers
-
-First of all, this repository is **unofficial**; it is maintained in my capacity as a volunteer, NOT as a moderator. There are a lot of templates here and it is not guaranteed that all of them are 100% up to date with the newest guidelines. It is your responsibility to know the guidelines and double check that your transcription meets them, even if using one of these templates.
-
-**For new transcribers**, it is highly recommended that you do NOT use this repository until you have some experience with transcribing memes and images yourself. As stated above, it's not definite that everything here is up to date, and it will be far more beneficial for you to learn the basics early rather than copy paste for some quick gamma.
 
 ## Contributing
 
