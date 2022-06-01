@@ -26,6 +26,8 @@ At a basic level, each template entry contains three links:
 
 Some templates have multiple variants, either because the meme has several types that need to be transcribed a little differently, or because there are different common ways of transcribing the meme. In the latter case, there is a recommended variant, which is always listed first.
 
+Many templates contain placeholders for the variable parts of the meme. These are indicated by ``{{REPLACE ME}}``, and the entire placeholder, curly brackets included, should be replaced with whatever text is in the respective part of the image being transcribed.
+
 ## Contributing
 
 ***Contributing guide coming soon...***
