@@ -86,7 +86,7 @@ An image of someone using a soda fountain to pour two sodas into one large cup.
 A 2-column 2-row image. In the left two squares are 'Drake', a musician, in different states of how happy he is. 
 
 [source](https://raw.githubusercontent.com/MurdoMaclachlan/ToR-Repost-Collection/master/generic/drake/drake.md)\
-[preview](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/tree/master/generic/drake/drake.md)
+[preview](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/tree/master/generic/drake/drake.md)\
 [image](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/blob/master/generic/drake/drake.jpg)
 
 ## Excuse Me What the Fuck
