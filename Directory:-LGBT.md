@@ -118,17 +118,9 @@ Bedroom with the text "Maybe I'll just die."
 
 A variant of the Drakeposting meme, where Drake is replaced with the character Sayori from "Doki Doki Literature Club".
 
+[source](https://raw.githubusercontent.com/MurdoMaclachlan/ToR-Repost-Collection/master/lgbtplus/sayori-drake/sayori-drake.md)\
+[preview](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/tree/master/lgbtplus/sayori-drake/sayori-drake.md)\
 [image](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/tree/master/lgbtplus/sayori-drake/sayori-drake.png)
-
-### No table variant (recommended)
-
-[source](https://raw.githubusercontent.com/MurdoMaclachlan/ToR-Repost-Collection/master/lgbtplus/sayori-drake/sayori-drake-no-table.md)\
-[preview](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/tree/master/lgbtplus/sayori-drake/sayori-drake-no-table.md)
-
-### Table variant
-
-[source](https://raw.githubusercontent.com/MurdoMaclachlan/ToR-Repost-Collection/master/lgbtplus/sayori-drake/sayori-drake-table.md)\
-[preview](https://github.com/MurdoMaclachlan/ToR-Repost-Collection/tree/master/lgbtplus/sayori-drake/sayori-drake-table.md)
 
 ## Sprinkling Hormones
 
